@@ -1,0 +1,27 @@
+# --- Core Frameworks ---
+# Note: Torch is excluded here to force you to use the manual install command 
+# for the best Apple Silicon support (see README).
+torchvision
+accelerate>=0.26.0
+
+# --- Model & tokenizer ---
+# GLM-OCR is very new, so we need the bleeding-edge version of transformers
+git+https://github.com/huggingface/transformers.git
+git+https://github.com/huggingface/peft.git
+sentencepiece
+huggingface_hub
+protobuf
+einops
+
+# --- Image Processing ---
+pillow
+opencv-python
+timm
+matplotlib
+av
+PyMuPDF  # PDF to image conversion
+
+# --- Web UI ---
+gradio>=5.0.0
+markdown
+requests

@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+
+# Development/Debug
+Issues/
+design/
+.agent/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Environment
+.env
+.venv
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model cache (optional - uncomment if you want to exclude)
+# ~/.cache/huggingface/
